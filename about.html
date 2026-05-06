@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReviewCheck — о проекте</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header compact-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">ReviewCheck</a>
+      <div class="nav-links">
+        <a href="index.html">Проверка</a>
+        <a href="algorithm.html">Алгоритм</a>
+        <a class="active" href="about.html">О проекте</a>
+      </div>
+    </nav>
+    <section class="hero compact-hero">
+      <p class="eyebrow">Описание проекта</p>
+      <h1>Назначение web-сервиса ReviewCheck</h1>
+      <p>
+        ReviewCheck разработан как учебный прототип IT-сервиса для защиты пользователей маркетплейсов
+        от недостоверных и чрезмерно рекламных отзывов.
+      </p>
+    </section>
+  </header>
+
+  <main class="content-page">
+    <section class="card">
+      <h2>Цель проекта</h2>
+      <p>
+        Цель разработки состоит в создании понятного web-инструмента, который позволяет вставить текст отзыва,
+        получить оценку искренности, увидеть сомнительные фразы и сформировать более естественную версию текста.
+      </p>
+    </section>
+
+    <section class="card two-columns">
+      <div>
+        <h2>Пользовательские сценарии</h2>
+        <ul class="list">
+          <li>Пользователь открывает страницу проверки.</li>
+          <li>Вставляет отзыв из маркетплейса.</li>
+          <li>Нажимает кнопку проверки.</li>
+          <li>Получает процент искренности и перечень сработавших критериев.</li>
+          <li>При необходимости формирует более спокойную версию отзыва.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Структура проекта</h2>
+        <ul class="list">
+          <li><code>index.html</code> — основная страница проверки.</li>
+          <li><code>algorithm.html</code> — описание модели оценки.</li>
+          <li><code>about.html</code> — описание проекта.</li>
+          <li><code>styles.css</code> — оформление интерфейса.</li>
+          <li><code>script.js</code> — логика анализа текста.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Выбор технологий</h2>
+      <p>
+        Проект реализован на HTML, CSS и JavaScript. Такой стек выбран из-за простоты запуска,
+        отсутствия необходимости в сервере и достаточной функциональности для обработки текста в браузере.
+        Это делает сервис удобным для демонстрации и размещения на GitHub Pages.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Проект можно открыть локально через index.html или разместить на GitHub Pages.</p>
+  </footer>
+</body>
+</html>

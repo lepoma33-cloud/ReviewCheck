@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReviewCheck — проверка отзыва</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">ReviewCheck</a>
+      <div class="nav-links">
+        <a class="active" href="index.html">Проверка</a>
+        <a href="algorithm.html">Алгоритм</a>
+        <a href="about.html">О проекте</a>
+      </div>
+    </nav>
+    <section class="hero">
+      <p class="eyebrow">Web-сервис для анализа отзывов</p>
+      <h1>Детектор сомнительных отзывов на маркетплейсах</h1>
+      <p>
+        Сервис оценивает текст отзыва по набору эвристических правил: эмоциональность,
+        отсутствие конкретики, рекламные слова и неестественное оформление текста.
+      </p>
+    </section>
+  </header>
+
+  <main class="page-grid">
+    <section class="card input-card">
+      <h2>Проверка отзыва</h2>
+      <p class="muted">
+        Вставьте отзыв, скопированный с маркетплейса. Анализ выполняется прямо в браузере,
+        без серверной части и без машинного обучения.
+      </p>
+
+      <textarea id="reviewInput" placeholder="Например: ТОВАР ОГОНЬ!!! ВСЕМ СОВЕТУЮ!!! СКИДКА ТОП!!!"></textarea>
+
+      <div class="buttons">
+        <button type="button" id="analyzeButton" class="button primary">Проверить отзыв</button>
+        <button type="button" id="truthfulButton" class="button secondary">Сгенерировать правдивый отзыв</button>
+        <button type="button" id="clearButton" class="button ghost">Очистить</button>
+      </div>
+
+      <p id="errorMessage" class="error-message"></p>
+    </section>
+
+    <section class="card result-card">
+      <h2>Результат</h2>
+      <div id="riskLabel" class="risk-label risk-wait">Ожидает проверки</div>
+
+      <div id="speedometer" class="speedometer">
+        <div class="speedometer-inner">
+          <strong id="sincerityScore">—</strong>
+          <span>искренность</span>
+        </div>
+      </div>
+
+      <p id="summary" class="muted center-text">
+        После проверки здесь появится краткий вывод о степени доверия к отзыву.
+      </p>
+
+      <div id="criteriaList" class="criteria-list"></div>
+    </section>
+
+    <section class="card wide-card">
+      <h2>Подсветка сомнительных фрагментов</h2>
+      <p class="muted">
+        Сервис выделяет слова и элементы оформления, которые повышают вероятность искусственного отзыва.
+      </p>
+      <div id="highlightedReview" class="highlighted-review">Пока нет данных для отображения.</div>
+      <div id="truthfulReview" class="truthful-review hidden"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>ReviewCheck — учебный IT-сервис на HTML, CSS и JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
